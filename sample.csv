@@ -1,0 +1,4 @@
+id,title,kind,status,trusted,nigeria,kyc,payout,android,min_followers,cost_ngn,minutes,deadline_wat,reward,action,url
+EX1,Example delivery task,delivery,ready,yes,yes,yes,yes,yes,0,0,30,2026-12-22 18:00,Fixed fee,Deliver draft to client,
+EX2,Example bounty,bounty,ready,yes,yes,yes,yes,yes,0,0,45,2026-12-23 23:59,Prize pool,Record and submit entry,
+EX3,Unverified bounty,bounty,ready,no,yes,yes,no,yes,0,0,30,2026-12-24 15:00,Unverified,Rejected by gate,
